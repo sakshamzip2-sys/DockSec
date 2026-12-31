@@ -75,6 +75,19 @@ All notable changes to DockSec are documented in this file.
   user only if it is missing. A group named `appuser` without a user, from the
   base image, a heredoc or a build argument, can still break the build. (#657)
 
+- **The README and website examples now pin the 2026.12.30 release.** The CI
+  pages (Azure Pipelines, GitHub Actions, GitLab, Jenkins, pre-commit) and the
+  getting-started guide still showed 2026.12.29. The comparison pages keep
+  2026.12.29.1 because they describe the version that was measured. (#665)
+
+### Changed
+
+- **README and website examples now use the released 2026.12.30 pins.** The
+  GitHub Actions, GitLab, Jenkins, Azure Pipelines and pre-commit pages and the
+  getting-started guide show the current version. The repository also gained a
+  GSoC 2027 proposal, architecture and design-system guides, and an updated
+  security policy with links to the privacy guidance. (#664)
+
 ## 2026.12.30
 
 ### Changed
